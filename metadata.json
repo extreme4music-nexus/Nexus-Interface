@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Interface",
+  "description": "A high-fidelity frontend interface for the Nexus AI system.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

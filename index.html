@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0a0f1c" />
+    <title>Nexus Interface</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              mono: ['"JetBrains Mono"', 'monospace'],
+              sans: ['"Inter"', 'sans-serif']
+            },
+            colors: {
+              nexus: {
+                900: 'rgb(var(--nexus-900) / <alpha-value>)',
+                800: 'rgb(var(--nexus-800) / <alpha-value>)',
+                700: 'rgb(var(--nexus-700) / <alpha-value>)',
+                primary: 'rgb(var(--nexus-primary) / <alpha-value>)',
+                secondary: 'rgb(var(--nexus-secondary) / <alpha-value>)',
+                alert: 'rgb(var(--nexus-alert) / <alpha-value>)',
+                success: 'rgb(var(--nexus-success) / <alpha-value>)'
+              }
+            },
+            animation: {
+              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'spin-slow': 'spin 8s linear infinite',
+              'reverse-spin': 'spin 8s linear infinite reverse'
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      :root {
+        /* Default Nexus Core Theme */
+        --nexus-900: 10 15 28;    /* #0a0f1c */
+        --nexus-800: 17 24 39;    /* #111827 */
+        --nexus-700: 31 41 55;    /* #1f2937 */
+        --nexus-primary: 6 182 212; /* #06b6d4 */
+        --nexus-secondary: 139 92 246; /* #8b5cf6 */
+        --nexus-alert: 239 68 68;   /* #ef4444 */
+        --nexus-success: 16 185 129; /* #10b981 */
+      }
+
+      body {
+        background-color: rgb(var(--nexus-900));
+        color: #e5e7eb;
+        overscroll-behavior-y: none;
+        -webkit-tap-highlight-color: transparent;
+        transition: background-color 0.5s ease;
+      }
+      /* Custom Scrollbar */
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: rgb(var(--nexus-800)); 
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: rgb(var(--nexus-700)); 
+        border-radius: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: rgb(var(--nexus-700) / 0.8); 
+      }
+      /* Safe area padding for mobile */
+      .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.32.0",
+    "react-dom": "https://aistudiocdn.com/react-dom@^19.2.1"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
